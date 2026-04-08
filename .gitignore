@@ -1,0 +1,9 @@
+```gitignore
+# Image files (if they are generated/computed results)
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.webm
+```
